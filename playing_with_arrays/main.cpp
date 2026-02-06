@@ -26,5 +26,10 @@ int main() {
     }
     // awesome! so if we just add an integer number to the memory address, we go up in the memory
 
+    // some extra stuff
+    // sizeof() returns number of bytes. lets see how big nums is
+
+    std::cout << sizeof(nums) << " bytes\n";
+
     return 0;
 }
